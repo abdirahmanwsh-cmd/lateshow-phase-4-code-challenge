@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "/home/abdirahman/snap/code/218/.local/share/virtualenvs/lateshow-phase-4-code-challenge-tT2vvglW/bin/python",
+    "python.pythonPath": "/home/abdirahman/snap/code/218/.local/share/virtualenvs/lateshow-phase-4-code-challenge-tT2vvglW/bin/python"
+}
+{
+    "python-envs.defaultEnvManager": "ms-python.python:pyenv",
+    "python-envs.pythonProjects": []
+}
